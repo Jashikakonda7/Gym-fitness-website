@@ -1,0 +1,6 @@
+{
+  "name": "The Kings Gym",
+  "description": "Premium gym and fitness center website in Palakollu, West Godavari, Andhra Pradesh, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
